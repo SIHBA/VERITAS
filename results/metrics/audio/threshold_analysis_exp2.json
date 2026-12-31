@@ -1,0 +1,29 @@
+{
+    "experiment": "six_second_audio",
+    "dataset": "ASVspoof 2019 LA development split",
+    "samples": 24844,
+    "default_threshold": {
+        "threshold": 0.507369339466095,
+        "accuracy": 0.9840202865883111,
+        "macro_f1": 0.9587251520631621,
+        "balanced_accuracy": 0.9825805249648092,
+        "spoof_precision": 0.9977724235122971,
+        "spoof_recall": 0.9843918191603875
+    },
+    "best_macro_f1": {
+        "threshold": 0.12632615864276886,
+        "accuracy": 0.9909434873611335,
+        "macro_f1": 0.9753624394339859,
+        "balanced_accuracy": 0.9746188572307286,
+        "spoof_precision": 0.9947545393409549,
+        "spoof_recall": 0.9951560818083961
+    },
+    "best_balanced_accuracy": {
+        "threshold": 0.5664907693862915,
+        "accuracy": 0.9826517469006602,
+        "macro_f1": 0.9555801915495874,
+        "balanced_accuracy": 0.9835561242796365,
+        "spoof_precision": 0.9982226678211731,
+        "spoof_recall": 0.9824183710082526
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "experiment": "six_second_audio",
+    "threshold": 0.5,
+    "accuracy": 0.7389699173182476,
+    "precision": 0.9975390564918372,
+    "recall": 0.7106696722081337,
+    "macro_f1": 0.6339557049849268,
+    "roc_auc": 0.9483555868249691,
+    "eer": 0.11057887980965246,
+    "confusion_matrix": [
+        [
+            7243,
+            112
+        ],
+        [
+            18483,
+            45399
+        ]
+    ],
+    "evaluation_samples": 71237
+}

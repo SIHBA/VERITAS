@@ -1,0 +1,178 @@
+[
+    {
+        "video_id": "033",
+        "source_group": "33",
+        "actual": "real",
+        "predicted": "real",
+        "average_fake_probability": 0.423644,
+        "frames_analysed": 33,
+        "faces_analysed": 83,
+        "status": "success",
+        "error": null
+    },
+    {
+        "video_id": "033_097",
+        "source_group": "33",
+        "actual": "fake",
+        "predicted": "fake",
+        "average_fake_probability": 0.648078,
+        "frames_analysed": 33,
+        "faces_analysed": 81,
+        "status": "success",
+        "error": null
+    },
+    {
+        "video_id": "035",
+        "source_group": "35",
+        "actual": "real",
+        "predicted": "fake",
+        "average_fake_probability": 0.703632,
+        "frames_analysed": 17,
+        "faces_analysed": 17,
+        "status": "success",
+        "error": null
+    },
+    {
+        "video_id": "035_036",
+        "source_group": "35",
+        "actual": "fake",
+        "predicted": "fake",
+        "average_fake_probability": 0.990863,
+        "frames_analysed": 17,
+        "faces_analysed": 17,
+        "status": "success",
+        "error": null
+    },
+    {
+        "video_id": "036",
+        "source_group": "35",
+        "actual": "real",
+        "predicted": "real",
+        "average_fake_probability": 0.04295,
+        "frames_analysed": 14,
+        "faces_analysed": 14,
+        "status": "success",
+        "error": null
+    },
+    {
+        "video_id": "036_035",
+        "source_group": "35",
+        "actual": "fake",
+        "predicted": "fake",
+        "average_fake_probability": 0.859574,
+        "frames_analysed": 14,
+        "faces_analysed": 16,
+        "status": "success",
+        "error": null
+    },
+    {
+        "video_id": "097",
+        "source_group": "33",
+        "actual": "real",
+        "predicted": "real",
+        "average_fake_probability": 0.162697,
+        "frames_analysed": 20,
+        "faces_analysed": 24,
+        "status": "success",
+        "error": null
+    },
+    {
+        "video_id": "097_033",
+        "source_group": "33",
+        "actual": "fake",
+        "predicted": "real",
+        "average_fake_probability": 0.139937,
+        "frames_analysed": 20,
+        "faces_analysed": 25,
+        "status": "success",
+        "error": null
+    },
+    {
+        "video_id": "585",
+        "source_group": "585",
+        "actual": "real",
+        "predicted": "real",
+        "average_fake_probability": 0.155093,
+        "frames_analysed": 12,
+        "faces_analysed": 18,
+        "status": "success",
+        "error": null
+    },
+    {
+        "video_id": "585_599",
+        "source_group": "585",
+        "actual": "fake",
+        "predicted": "fake",
+        "average_fake_probability": 0.768803,
+        "frames_analysed": 12,
+        "faces_analysed": 21,
+        "status": "success",
+        "error": null
+    },
+    {
+        "video_id": "599",
+        "source_group": "585",
+        "actual": "real",
+        "predicted": "real",
+        "average_fake_probability": 0.213164,
+        "frames_analysed": 14,
+        "faces_analysed": 26,
+        "status": "success",
+        "error": null
+    },
+    {
+        "video_id": "599_585",
+        "source_group": "585",
+        "actual": "fake",
+        "predicted": "fake",
+        "average_fake_probability": 0.620301,
+        "frames_analysed": 14,
+        "faces_analysed": 24,
+        "status": "success",
+        "error": null
+    },
+    {
+        "video_id": "980",
+        "source_group": "980",
+        "actual": "real",
+        "predicted": "real",
+        "average_fake_probability": 8.2e-05,
+        "frames_analysed": 16,
+        "faces_analysed": 16,
+        "status": "success",
+        "error": null
+    },
+    {
+        "video_id": "980_992",
+        "source_group": "980",
+        "actual": "fake",
+        "predicted": "fake",
+        "average_fake_probability": 0.621446,
+        "frames_analysed": 16,
+        "faces_analysed": 17,
+        "status": "success",
+        "error": null
+    },
+    {
+        "video_id": "992",
+        "source_group": "980",
+        "actual": "real",
+        "predicted": "real",
+        "average_fake_probability": 0.017068,
+        "frames_analysed": 29,
+        "faces_analysed": 30,
+        "status": "success",
+        "error": null
+    },
+    {
+        "video_id": "992_980",
+        "source_group": "980",
+        "actual": "fake",
+        "predicted": "fake",
+        "average_fake_probability": 0.756878,
+        "frames_analysed": 29,
+        "faces_analysed": 30,
+        "status": "success",
+        "error": null
+    }
+]

@@ -1,0 +1,78 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Node.js
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary uploads and processing
+tmp/
+temp/
+uploads/
+*.tmp
+*.log
+
+# Python and model caches
+.cache/
+
+# Private forensic evidence and uploaded-media reports
+results/evidence/
+results/reports/unified_*.json
+
+# Local temporary forensic uploads
+results/uploads/
+
+# Large datasets and generated media — retain lightweight manifests
+datasets/raw/
+datasets/processed/audio/
+datasets/processed/audio_features/
+datasets/processed/audio_features_exp2/
+datasets/processed/faces/
+datasets/processed/video_frames/
+datasets/processed/inference_faces/
+datasets/processed/inference_frames/
+
+# Local test media
+empty_test.jpg
+datasets/raw/face_test.jpeg
+datasets/raw/test_image.png
+
+# Backup and editor-generated files
+*.bak
+*.backup
+frontend/src/App.backup.jsx
+
+# Unused Vite starter assets
+frontend/src/assets/react.svg
+frontend/src/assets/vite.svg
+
+# Local video inference test reports
+results/reports/video_inference_*.json
+
+# Grad-CAM visualizations (retain locally; review before publication)
+results/plots/gradcam/
+results/plots/gradcam_analysis/

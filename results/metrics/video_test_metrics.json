@@ -1,0 +1,65 @@
+{
+    "evaluation": "FaceForensics++ held-out video-level test",
+    "model": "DeepfakeResNet18",
+    "method": "Face-crop inference with frame-level majority voting",
+    "frame_interval_seconds": 1,
+    "total_videos": 16,
+    "successful_videos": 16,
+    "failed_videos": 0,
+    "accuracy": 0.875,
+    "precision_fake": 0.875,
+    "recall_fake": 0.875,
+    "f1_fake": 0.875,
+    "macro_f1": 0.875,
+    "confusion_matrix_labels": [
+        "real",
+        "fake"
+    ],
+    "confusion_matrix": [
+        [
+            7,
+            1
+        ],
+        [
+            1,
+            7
+        ]
+    ],
+    "classification_report": {
+        "real": {
+            "precision": 0.875,
+            "recall": 0.875,
+            "f1-score": 0.875,
+            "support": 8.0
+        },
+        "fake": {
+            "precision": 0.875,
+            "recall": 0.875,
+            "f1-score": 0.875,
+            "support": 8.0
+        },
+        "accuracy": 0.875,
+        "macro avg": {
+            "precision": 0.875,
+            "recall": 0.875,
+            "f1-score": 0.875,
+            "support": 16.0
+        },
+        "weighted avg": {
+            "precision": 0.875,
+            "recall": 0.875,
+            "f1-score": 0.875,
+            "support": 16.0
+        }
+    },
+    "roc_auc": 0.875,
+    "roc_auc_note": "Computed from average face-level fake probabilities, not majority-vote predictions.",
+    "limitations": [
+        "Evaluation uses the existing held-out image test source groups.",
+        "Video predictions use sampled frames and majority voting.",
+        "Temporal statistics are not produced by a learned temporal model.",
+        "The evaluation set contains only 16 videos from four source groups.",
+        "Two videos were previously used for smoke testing.",
+        "Results should not be interpreted as universal deepfake detection accuracy."
+    ]
+}

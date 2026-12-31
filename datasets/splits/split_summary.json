@@ -1,0 +1,29 @@
+{
+    "random_state": 42,
+    "total_samples": 2775,
+    "total_source_groups": 25,
+    "group_leakage": false,
+    "splits": {
+        "train": {
+            "samples": 1801,
+            "source_groups": 17,
+            "real": 898,
+            "fake": 903,
+            "percentage": 64.9
+        },
+        "validation": {
+            "samples": 515,
+            "source_groups": 4,
+            "real": 260,
+            "fake": 255,
+            "percentage": 18.56
+        },
+        "test": {
+            "samples": 459,
+            "source_groups": 4,
+            "real": 228,
+            "fake": 231,
+            "percentage": 16.54
+        }
+    }
+}

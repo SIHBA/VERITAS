@@ -1,0 +1,28 @@
+{
+    "dataset": "ASVspoof 2019 LA development split",
+    "samples": 24844,
+    "default_threshold": {
+        "threshold": 0.49222156405448914,
+        "accuracy": 0.9823297375623893,
+        "macro_f1": 0.9547847942396082,
+        "balanced_accuracy": 0.9830291063183574,
+        "spoof_precision": 0.9981311819134874,
+        "spoof_recall": 0.9821492644420524
+    },
+    "best_macro_f1": {
+        "threshold": 0.09099940955638885,
+        "accuracy": 0.9914265013685397,
+        "macro_f1": 0.9766926776931876,
+        "balanced_accuracy": 0.976278418132178,
+        "spoof_precision": 0.9951123268014888,
+        "spoof_recall": 0.995335486185863
+    },
+    "best_balanced_accuracy": {
+        "threshold": 0.44517451524734497,
+        "accuracy": 0.984583802930285,
+        "macro_f1": 0.9601806882624462,
+        "balanced_accuracy": 0.9841111301687189,
+        "spoof_precision": 0.9980906487248261,
+        "spoof_recall": 0.9847057768209544
+    }
+}
